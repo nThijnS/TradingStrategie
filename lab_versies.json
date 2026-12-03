@@ -99,6 +99,30 @@
    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
    "geblokkeerd": {},
    "onderzoek": null
+  },
+  {
+   "sinds": "2026-12-03",
+   "status": "onderzoek",
+   "strategie": null,
+   "titel": "Onderzoek: Momentum (geen orders)",
+   "variant": null,
+   "variant_key": null,
+   "variant_txt": "",
+   "ondergrens": null,
+   "n": 0,
+   "reden": "geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders",
+   "geblokkeerd": {},
+   "onderzoek": {
+    "strategie": "momentum",
+    "titel": "Momentum",
+    "variant_key": "{\"er\": 0.5, \"lb\": 15, \"sm\": 2.0, \"tp\": 2.0}",
+    "variant_txt": "efficiëntie > 0.5, stop 2xATR, lookback 15, doel 2R",
+    "redenen": [
+     "P2: validatie -0.024R bij 1.5x kosten, ondergrens -0.274R",
+     "P4: Deflated Sharpe 0.07 (< 0.95, 44 varianten geprobeerd)",
+     "P5: zonder de 5 beste validatietrades niet positief"
+    ]
+   }
   }
  ],
  "ETH": [
