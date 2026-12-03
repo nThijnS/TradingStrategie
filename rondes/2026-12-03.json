@@ -1,0 +1,609 @@
+{
+ "briefing": "MarktRadar 2026-12-03\nBTC: ONDERZOEKEN (omlaag, zekerheid 0.58). Eén aanwijzing of beperkte zekerheid; nog geen bevestiging.\nETH: ONDERZOEKEN (omlaag, zekerheid 0.55). Eén aanwijzing of beperkte zekerheid; nog geen bevestiging.\nSOL: GEEN_ACTIE. Veto van de Skeptic: Kosten van 0.75% heen en terug zijn te hoog voor een dagbeweging.\nGOUD: GEEN_ACTIE. Geen richting met bron gevonden.\nZILVER: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "GOUD",
+  "ZILVER"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "BTC",
+   "oordeel": "ONDERZOEKEN",
+   "reden": "Eén aanwijzing of beperkte zekerheid; nog geen bevestiging.",
+   "richting": "omlaag",
+   "steun": [
+    "charts"
+   ],
+   "zekerheid": 0.58
+  },
+  {
+   "markt": "ETH",
+   "oordeel": "ONDERZOEKEN",
+   "reden": "Eén aanwijzing of beperkte zekerheid; nog geen bevestiging.",
+   "richting": "omlaag",
+   "steun": [
+    "charts"
+   ],
+   "zekerheid": 0.552
+  },
+  {
+   "markt": "SOL",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Veto van de Skeptic: Kosten van 0.75% heen en terug zijn te hoog voor een dagbeweging.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "GOUD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "ZILVER",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-03T13:03:15Z",
+ "ronde_id": "2026-12-03",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.62), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "omlaag",
+     "zekerheid": 0.58
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 100% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 51288.4, vorige dag 58728.1-60649.4, 20 dagen 55180.7-71428.4.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Signaal op de laatste candle: Momentum short, Breakout short. Niet door de poort, dus geen bewijs.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.51), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ETH-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ETH-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ETH",
+     "richting": "omlaag",
+     "zekerheid": 0.552
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 98% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ETH-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ETH-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ETH",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1506.6, vorige dag 1636.96-1695.99, 20 dagen 1537.37-2018.57.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ETH-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ETH-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ETH",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.36), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SOL-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SOL-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "omlaag",
+     "zekerheid": 0.515
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 98% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SOL-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SOL-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 63.25, vorige dag 70.34-73.63, 20 dagen 64.86-82.31.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SOL-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SOL-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Signaal op de laatste candle: Momentum short. Niet door de poort, dus geen bewijs.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SOL-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SOL-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.22), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 86% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 3780.8, vorige dag 3594.8-3706, 20 dagen 3453.8-4150.7.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Signaal op de laatste candle: Momentum long, Breakout long. Niet door de poort, dus geen bewijs.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.21), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 69% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 46.52, vorige dag 42.415-45.175, 20 dagen 38.42-53.685.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-03T13:00:00Z",
+   "gemaakt_op": "2026-12-03T13:03:15Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-03"
+  },
+  "news": {
+   "bevindingen": [],
+   "bot": "news",
+   "data_tot": "2026-12-03T13:03:15Z",
+   "gemaakt_op": "2026-12-03T13:03:15Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-03"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -14.45% (beweging hoger dan 100% van de historie), volatiliteit 100%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 1.0
+    },
+    {
+     "bewering": "Opvallend: 24 uur -10.43% (beweging hoger dan 100% van de historie), volatiliteit 99%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ETH-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ETH-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ETH",
+     "richting": "geen",
+     "zekerheid": 0.999
+    },
+    {
+     "bewering": "Opvallend: 24 uur -12.54% (beweging hoger dan 100% van de historie), volatiliteit 99%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SOL-USD",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SOL-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "geen",
+     "zekerheid": 0.999
+    },
+    {
+     "bewering": "Opvallend: 24 uur +3.15% (beweging hoger dan 95% van de historie), volatiliteit 97%, volume 71%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.968
+    },
+    {
+     "bewering": "Opvallend: 24 uur +5.58% (beweging hoger dan 96% van de historie), volatiliteit 96%, volume 90%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-03T13:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.963
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-03T13:00:00Z",
+   "gemaakt_op": "2026-12-03T13:03:15Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-03"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 87% long. Nog geen vergelijking: 18 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 90% long. Nog geen vergelijking: 18 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ETH",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 96% long. Nog geen vergelijking: 18 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 68% long. Nog geen vergelijking: 18 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 84% long. Nog geen vergelijking: 18 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-03T13:03:15Z",
+   "gemaakt_op": "2026-12-03T13:03:15Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-03"
+  },
+  "skeptic": {
+   "bevindingen": [
+    {
+     "bewering": "Tegenbewijs: Geen tegenbewijs volgens de vaste regels; de zekerheden van de bots zijn niet gemeten.",
+     "bronnen": [
+      {
+       "naam": "Gemeten kosten",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "core/markets.py"
+      },
+      {
+       "naam": "Onderzoek O9",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "rapport/2_onderzoek.md"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Tegenbewijs: Geen tegenbewijs volgens de vaste regels; de zekerheden van de bots zijn niet gemeten.",
+     "bronnen": [
+      {
+       "naam": "Gemeten kosten",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "core/markets.py"
+      },
+      {
+       "naam": "Onderzoek O9",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "rapport/2_onderzoek.md"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ETH",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Tegenbewijs: Kosten van 0.75% heen en terug zijn te hoog voor een dagbeweging.",
+     "bronnen": [
+      {
+       "naam": "Gemeten kosten",
+       "tijdstip": "2026-12-03T13:03:15Z",
+       "url": "core/markets.py"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "SOL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "skeptic",
+   "data_tot": "2026-12-03T13:03:15Z",
+   "gemaakt_op": "2026-12-03T13:03:15Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-03",
+   "veto": [
+    {
+     "markt": "SOL",
+     "reden": "Kosten van 0.75% heen en terug zijn te hoog voor een dagbeweging."
+    }
+   ]
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": [
+  {
+   "bron": "chief",
+   "horizon": "1d",
+   "id": "2026-12-03:chief:BTC:0",
+   "markt": "BTC",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-03T13:03:15Z",
+   "zekerheid": 0.58
+  },
+  {
+   "bron": "chief",
+   "horizon": "1d",
+   "id": "2026-12-03:chief:ETH:1",
+   "markt": "ETH",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-03T13:03:15Z",
+   "zekerheid": 0.552
+  },
+  {
+   "bron": "charts",
+   "horizon": "1d",
+   "id": "2026-12-03:charts:BTC:2",
+   "markt": "BTC",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-03T13:03:15Z",
+   "zekerheid": 0.58
+  },
+  {
+   "bron": "charts",
+   "horizon": "1d",
+   "id": "2026-12-03:charts:ETH:3",
+   "markt": "ETH",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-03T13:03:15Z",
+   "zekerheid": 0.552
+  },
+  {
+   "bron": "charts",
+   "horizon": "1d",
+   "id": "2026-12-03:charts:SOL:4",
+   "markt": "SOL",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-03T13:03:15Z",
+   "zekerheid": 0.515
+  }
+ ]
+}
