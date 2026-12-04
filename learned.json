@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T16:07-05:00",
+ "bijgewerkt": "2026-12-04T05:46-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -16,11 +16,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP 1.5 · NY AM + London · bias geen",
    "score": {
-    "n": 45,
-    "gem": 0.128,
-    "score": -0.167,
-    "win": 0.533,
-    "totaal": 5.74
+    "n": 46,
+    "gem": 0.1,
+    "score": -0.172,
+    "win": 0.522,
+    "totaal": 4.59
    },
    "sinds": "2026-10-30",
    "selectie": {
