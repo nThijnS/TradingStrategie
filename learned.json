@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T05:46-05:00",
+ "bijgewerkt": "2026-12-04T22:00-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -54,35 +54,6 @@
     "status": "onderzoek",
     "strategie": null,
     "reden": "geen strategie haalt de poort; trend is in train en validatie positief en wordt gevolgd zonder orders"
-   }
-  },
-  "GOUD": {
-   "actief": false,
-   "cfg": {
-    "disp_pct": 0.7,
-    "disp_atr": 1.5,
-    "tp_mode": "R",
-    "tp_r": 2.0
-   },
-   "kans_sess": [
-    "London",
-    "NY AM",
-    "NY PM"
-   ],
-   "need_bias_b": false,
-   "variant": "strenger · TP 2.0 · alle sessies · bias geen",
-   "score": {
-    "n": 27,
-    "gem": 0.243,
-    "score": 0.015,
-    "win": 0.481,
-    "totaal": 6.56
-   },
-   "sinds": "2026-10-30",
-   "selectie": {
-    "status": "onderzoek",
-    "strategie": null,
-    "reden": "geen strategie haalt de poort; breakout is in train en validatie positief en wordt gevolgd zonder orders"
    }
   }
  }
