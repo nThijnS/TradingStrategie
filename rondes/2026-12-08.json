@@ -1,0 +1,301 @@
+{
+ "briefing": "MarktRadar 2026-12-08\nNVDA: GEEN_ACTIE. Geen richting met bron gevonden.\nBTC: GEEN_ACTIE. Geen richting met bron gevonden.\nES: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "NVDA",
+  "BTC",
+  "ES"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "NVDA",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "BTC",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "ES",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-08T00:15:11Z",
+ "ronde_id": "2026-12-08",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.35), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-07T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 98% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-07T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 130.82, vorige dag 136.51-141.18, 20 dagen 124.5-194.895.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-07T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.50), uur Uptrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-07T23:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 99% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-07T23:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 47686, vorige dag 42889.6-47205, 20 dagen 40840.6-65379.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-07T23:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.23), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-08T00:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 77% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-08T00:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 7214.75, vorige dag 7309-7331, 20 dagen 6898-7669.25.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-08T00:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-08T00:00:00Z",
+   "gemaakt_op": "2026-12-08T00:15:11Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-08"
+  },
+  "news": {
+   "bevindingen": [],
+   "bot": "news",
+   "data_tot": "2026-12-08T00:15:11Z",
+   "gemaakt_op": "2026-12-08T00:15:11Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-08"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -5.63% (beweging hoger dan 95% van de historie), volatiliteit 97%, volume 100%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-07T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 1.0
+    },
+    {
+     "bewering": "Opvallend: 24 uur +4.19% (beweging hoger dan 88% van de historie), volatiliteit 93%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h BTC-USD",
+       "tijdstip": "2026-12-07T23:00:00Z",
+       "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.929
+    },
+    {
+     "bewering": "Opvallend: 24 uur -1.51% (beweging hoger dan 90% van de historie), volatiliteit 85%, volume 49%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-08T00:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.903
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-08T00:00:00Z",
+   "gemaakt_op": "2026-12-08T00:15:11Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-08"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 95% long. Nog geen vergelijking: 20 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-08T00:15:11Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 84% long. Nog geen vergelijking: 20 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-08T00:15:11Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "BTC",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 74% long. Nog geen vergelijking: 20 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-08T00:15:11Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-08T00:15:11Z",
+   "gemaakt_op": "2026-12-08T00:15:11Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-08"
+  },
+  "skeptic": {
+   "bevindingen": [],
+   "bot": "skeptic",
+   "data_tot": "2026-12-08T00:15:11Z",
+   "gemaakt_op": "2026-12-08T00:15:11Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-08",
+   "veto": []
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": []
+}
