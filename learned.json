@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T02:14-05:00",
+ "bijgewerkt": "2026-12-09T01:02-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -43,11 +43,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP DOL · NY AM + London · bias geen",
    "score": {
-    "n": 37,
-    "gem": -0.227,
-    "score": -0.536,
-    "win": 0.324,
-    "totaal": -8.41
+    "n": 36,
+    "gem": -0.262,
+    "score": -0.537,
+    "win": 0.306,
+    "totaal": -9.43
    },
    "sinds": "2026-11-02",
    "selectie": {
