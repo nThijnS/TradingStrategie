@@ -41200,5 +41200,1111 @@
     ]
    }
   }
+ },
+ {
+  "t": "2026-12-10T04:53-05:00",
+  "markten": {
+   "BTC": {
+    "regime": "Zijwaarts, hoge volatiliteit",
+    "keuze": "Onderzoek: Momentum (geen orders)",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P2: validatie +0.050R bij 1.5x kosten, ondergrens -0.241R; P3: train -0.123R; P4: Deflated Sharpe 0.00 (< 0.95, 44 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.016R bij 1.5x kosten, ondergrens -0.274R; P4: Deflated Sharpe 0.06 (< 0.95, 44 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.325R bij 1.5x kosten, ondergrens -0.429R; P3: train -0.124R; P4: Deflated Sharpe 0.00 (< 0.95, 44 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.132R bij 1.5x kosten, ondergrens -0.230R; P3: train -0.135R; P4: Deflated Sharpe 0.00 (< 0.95, 44 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.265R bij 1.5x kosten, ondergrens -0.532R; P3: train -0.203R; P4: Deflated Sharpe 0.00 (< 0.95, 44 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 45,
+      "nieuw": 0.095,
+      "ondergrens": -0.063,
+      "historisch": -0.075
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 47,
+      "nieuw": 0.024,
+      "ondergrens": -0.149,
+      "historisch": 0.055
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 179,
+      "nieuw": -0.068,
+      "ondergrens": -0.162,
+      "historisch": -0.12
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 84,
+      "nieuw": -0.166,
+      "ondergrens": -0.311,
+      "historisch": -0.193
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 151,
+      "nieuw": -0.252,
+      "ondergrens": -0.335,
+      "historisch": -0.159
+     }
+    ]
+   },
+   "ETH": {
+    "regime": "Zijwaarts, hoge volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P2: validatie -0.008R bij 1.5x kosten, ondergrens -0.250R; P3: train -0.024R; P4: Deflated Sharpe 0.01 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P1: te weinig data (92 train, 29 validatie; minimaal 30/30); P2: validatie -0.513R bij 1.5x kosten, ondergrens -0.690R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.149R bij 1.5x kosten, ondergrens -0.374R; P3: train -0.179R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.218R bij 1.5x kosten, ondergrens -0.314R; P3: train -0.076R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.208R bij 1.5x kosten, ondergrens -0.385R; P3: train -0.093R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 58,
+      "nieuw": 0.041,
+      "ondergrens": -0.133,
+      "historisch": -0.007
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 47,
+      "nieuw": -0.085,
+      "ondergrens": -0.241,
+      "historisch": -0.161
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 165,
+      "nieuw": -0.158,
+      "ondergrens": -0.255,
+      "historisch": -0.095
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 83,
+      "nieuw": -0.127,
+      "ondergrens": -0.264,
+      "historisch": -0.101
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 29,
+      "nieuw": -0.462,
+      "ondergrens": -0.657,
+      "historisch": -0.041
+     }
+    ]
+   },
+   "SOL": {
+    "regime": "Zijwaarts, hoge volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P2: validatie -0.829R bij 1.5x kosten, ondergrens -1.056R; P3: train -0.465R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.863R bij 1.5x kosten, ondergrens -1.142R; P3: train -0.522R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -1.082R bij 1.5x kosten, ondergrens -1.230R; P3: train -0.723R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.839R bij 1.5x kosten, ondergrens -1.026R; P3: train -0.577R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.807R bij 1.5x kosten, ondergrens -1.118R; P3: train -0.431R; P4: Deflated Sharpe 0.00 (< 0.95, 41 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 176,
+      "nieuw": -0.521,
+      "ondergrens": -0.614,
+      "historisch": -0.566
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 45,
+      "nieuw": -0.482,
+      "ondergrens": -0.666,
+      "historisch": -0.442
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 46,
+      "nieuw": -0.567,
+      "ondergrens": -0.712,
+      "historisch": -0.482
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 53,
+      "nieuw": -0.574,
+      "ondergrens": -0.746,
+      "historisch": -0.534
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 131,
+      "nieuw": -0.748,
+      "ondergrens": -0.837,
+      "historisch": -0.729
+     }
+    ]
+   },
+   "EURUSD": {
+    "regime": "Zijwaarts, normale volatiliteit",
+    "keuze": "Onderzoek: Volatiliteit (squeeze) (geen orders)",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort; volatiliteit is in train en validatie positief en wordt gevolgd zonder orders",
+    "afgewezen": [
+     {
+      "strategie": "ICT / Smart Money",
+      "reden": "P2: validatie +0.047R bij 1.5x kosten, ondergrens -0.172R; P3: train -0.028R; P4: Deflated Sharpe 0.01 (< 0.95, 95 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: te weinig data (153 train, 28 validatie; minimaal 30/30); P2: validatie -0.301R bij 1.5x kosten, ondergrens -0.666R; P3: train -0.012R; P4: Deflated Sharpe 0.00 (< 0.95, 95 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.057R bij 1.5x kosten, ondergrens -0.302R; P3: train -0.041R; P4: Deflated Sharpe 0.00 (< 0.95, 95 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie +0.134R bij 1.5x kosten, ondergrens -0.135R; P3: train -0.078R; P4: Deflated Sharpe 0.00 (< 0.95, 95 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.153R bij 1.5x kosten, ondergrens -0.446R; P3: train -0.055R; P4: Deflated Sharpe 0.00 (< 0.95, 95 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie +0.194R bij 1.5x kosten, ondergrens -0.035R; P4: Deflated Sharpe 0.11 (< 0.95, 95 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 32,
+      "nieuw": 0.227,
+      "ondergrens": 0.004,
+      "historisch": 0.109
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 40,
+      "nieuw": 0.174,
+      "ondergrens": -0.025,
+      "historisch": -0.037
+     },
+     {
+      "strategie": "ICT / Smart Money",
+      "varianten": 48,
+      "n": 46,
+      "nieuw": 0.1,
+      "ondergrens": -0.078,
+      "historisch": 0.334
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 109,
+      "nieuw": -0.018,
+      "ondergrens": -0.137,
+      "historisch": -0.037
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 87,
+      "nieuw": -0.116,
+      "ondergrens": -0.242,
+      "historisch": -0.065
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 28,
+      "nieuw": -0.273,
+      "ondergrens": -0.457,
+      "historisch": -0.052
+     }
+    ]
+   },
+   "GBPUSD": {
+    "regime": "Downtrend, normale volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: te weinig data (160 train, 27 validatie; minimaal 30/30); P2: validatie -0.127R bij 1.5x kosten, ondergrens -0.419R; P4: Deflated Sharpe 0.02 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.240R bij 1.5x kosten, ondergrens -0.599R; P3: train -0.051R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.169R bij 1.5x kosten, ondergrens -0.411R; P4: Deflated Sharpe 0.03 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.256R bij 1.5x kosten, ondergrens -0.535R; P3: train -0.018R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.074R bij 1.5x kosten, ondergrens -0.307R; P3: train -0.179R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 78,
+      "nieuw": -0.003,
+      "ondergrens": -0.155,
+      "historisch": -0.146
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 42,
+      "nieuw": -0.104,
+      "ondergrens": -0.274,
+      "historisch": 0.021
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 27,
+      "nieuw": -0.08,
+      "ondergrens": -0.314,
+      "historisch": 0.009
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 93,
+      "nieuw": -0.196,
+      "ondergrens": -0.321,
+      "historisch": -0.047
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 42,
+      "nieuw": -0.18,
+      "ondergrens": -0.362,
+      "historisch": -0.071
+     }
+    ]
+   },
+   "USDJPY": {
+    "regime": "Uptrend, normale volatiliteit",
+    "keuze": "Onderzoek: Volatiliteit (squeeze) (geen orders)",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort; volatiliteit is in train en validatie positief en wordt gevolgd zonder orders",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P2: validatie -0.168R bij 1.5x kosten, ondergrens -0.337R; P4: Deflated Sharpe 0.00 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.004R bij 1.5x kosten, ondergrens -0.137R; P4: Deflated Sharpe 0.08 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.194R bij 1.5x kosten, ondergrens -0.355R; P3: train -0.130R; P4: Deflated Sharpe 0.00 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.129R bij 1.5x kosten, ondergrens -0.280R; P3: train -0.012R; P4: Deflated Sharpe 0.00 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie +0.026R bij 1.5x kosten, ondergrens -0.273R; P4: Deflated Sharpe 0.17 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 63,
+      "nieuw": 0.061,
+      "ondergrens": -0.101,
+      "historisch": 0.09
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 94,
+      "nieuw": 0.024,
+      "ondergrens": -0.106,
+      "historisch": 0.045
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 120,
+      "nieuw": -0.09,
+      "ondergrens": -0.202,
+      "historisch": -0.024
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 97,
+      "nieuw": -0.153,
+      "ondergrens": -0.254,
+      "historisch": -0.134
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 4,
+      "n": 40,
+      "nieuw": -0.146,
+      "ondergrens": -0.268,
+      "historisch": -0.022
+     }
+    ]
+   },
+   "NQ": {
+    "regime": "Zijwaarts, hoge volatiliteit",
+    "keuze": "Onderzoek: Trend volgen (geen orders)",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort; trend is in train en validatie positief en wordt gevolgd zonder orders",
+    "afgewezen": [
+     {
+      "strategie": "ICT / Smart Money",
+      "reden": "P2: validatie -0.314R bij 1.5x kosten, ondergrens -0.560R; P4: Deflated Sharpe 0.04 (< 0.95, 110 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: te weinig data (122 train, 27 validatie; minimaal 30/30); P2: validatie +0.222R bij 1.5x kosten, ondergrens -0.128R; P4: Deflated Sharpe 0.16 (< 0.95, 110 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie +0.127R bij 1.5x kosten, ondergrens -0.096R; P4: Deflated Sharpe 0.13 (< 0.95, 110 varianten geprobeerd)"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie +0.071R bij 1.5x kosten, ondergrens -0.222R; P4: Deflated Sharpe 0.02 (< 0.95, 110 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie +0.023R bij 1.5x kosten, ondergrens -0.176R; P4: Deflated Sharpe 0.14 (< 0.95, 110 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.053R bij 1.5x kosten, ondergrens -0.238R; P4: Deflated Sharpe 0.03 (< 0.95, 110 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Trend volgen",
+      "varianten": 6,
+      "n": 27,
+      "nieuw": 0.229,
+      "ondergrens": 0.013,
+      "historisch": 0.157
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 108,
+      "nieuw": 0.143,
+      "ondergrens": -0.018,
+      "historisch": 0.086
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 6,
+      "n": 74,
+      "nieuw": 0.038,
+      "ondergrens": -0.12,
+      "historisch": 0.134
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 32,
+      "nieuw": 0.081,
+      "ondergrens": -0.131,
+      "historisch": 0.041
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 41,
+      "nieuw": -0.044,
+      "ondergrens": -0.224,
+      "historisch": 0.107
+     },
+     {
+      "strategie": "ICT / Smart Money",
+      "varianten": 48,
+      "n": 35,
+      "nieuw": -0.3,
+      "ondergrens": -0.5,
+      "historisch": 0.265
+     }
+    ]
+   },
+   "ES": {
+    "regime": "Zijwaarts, normale volatiliteit",
+    "keuze": "Onderzoek: Momentum (geen orders)",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P2: validatie -0.076R bij 1.5x kosten, ondergrens -0.261R; P3: train -0.013R; P4: Deflated Sharpe 0.01 (< 0.95, 57 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie +0.145R bij 1.5x kosten, ondergrens -0.076R; P4: Deflated Sharpe 0.04 (< 0.95, 57 varianten geprobeerd)"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie +0.126R bij 1.5x kosten, ondergrens -0.342R; P3: train -0.063R; P4: Deflated Sharpe 0.01 (< 0.95, 57 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.188R bij 1.5x kosten, ondergrens -0.440R; P3: train -0.015R; P4: Deflated Sharpe 0.00 (< 0.95, 57 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.198R bij 1.5x kosten, ondergrens -0.491R; P4: Deflated Sharpe 0.02 (< 0.95, 57 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Momentum",
+      "varianten": 5,
+      "n": 48,
+      "nieuw": 0.167,
+      "ondergrens": 0.007,
+      "historisch": 0.051
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 41,
+      "nieuw": 0.147,
+      "ondergrens": -0.049,
+      "historisch": -0.017
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 31,
+      "nieuw": -0.063,
+      "ondergrens": -0.263,
+      "historisch": -0.023
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 5,
+      "n": 75,
+      "nieuw": -0.168,
+      "ondergrens": -0.332,
+      "historisch": -0.03
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 42,
+      "nieuw": -0.179,
+      "ondergrens": -0.365,
+      "historisch": 0.021
+     }
+    ]
+   },
+   "DAX": {
+    "regime": "Zijwaarts, normale volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": true,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.020R bij 1.5x kosten, ondergrens -0.361R; P4: Deflated Sharpe 0.31 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.040R bij 1.5x kosten, ondergrens -0.280R; P3: train -0.049R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.224R bij 1.5x kosten, ondergrens -0.537R; P4: Deflated Sharpe 0.11 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 13,
+      "nieuw": 0.43,
+      "ondergrens": 0.168,
+      "historisch": 0.165
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 18,
+      "nieuw": 0.167,
+      "ondergrens": 0.045,
+      "historisch": -0.072
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 30,
+      "nieuw": -0.029,
+      "ondergrens": -0.171,
+      "historisch": 0.026
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 36,
+      "nieuw": -0.009,
+      "ondergrens": -0.204,
+      "historisch": 0.115
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 6,
+      "n": 30,
+      "nieuw": -0.213,
+      "ondergrens": -0.402,
+      "historisch": 0.076
+     }
+    ]
+   },
+   "GOUD": {
+    "regime": "Zijwaarts, normale volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": true,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "ICT / Smart Money",
+      "reden": "P1: te weinig data (95 train, 28 validatie; minimaal 30/30); P2: validatie +0.178R bij 1.5x kosten, ondergrens -0.017R; P3: train -0.157R; P4: Deflated Sharpe 0.00 (< 0.95, 91 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.184R bij 1.5x kosten, ondergrens -0.344R; P4: Deflated Sharpe 0.08 (< 0.95, 91 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.042R bij 1.5x kosten, ondergrens -0.254R; P4: Deflated Sharpe 0.01 (< 0.95, 91 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.019R bij 1.5x kosten, ondergrens -0.204R; P4: Deflated Sharpe 0.11 (< 0.95, 91 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.261R bij 1.5x kosten, ondergrens -0.508R; P4: Deflated Sharpe 0.01 (< 0.95, 91 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "ICT / Smart Money",
+      "varianten": 48,
+      "n": 28,
+      "nieuw": 0.198,
+      "ondergrens": -0.07,
+      "historisch": 0.28
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 31,
+      "nieuw": 0.073,
+      "ondergrens": -0.108,
+      "historisch": -0.007
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 4,
+      "n": 65,
+      "nieuw": -0.033,
+      "ondergrens": -0.143,
+      "historisch": 0.017
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 6,
+      "n": 91,
+      "nieuw": -0.008,
+      "ondergrens": -0.149,
+      "historisch": 0.094
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 48,
+      "nieuw": -0.167,
+      "ondergrens": -0.356,
+      "historisch": 0.107
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 36,
+      "nieuw": -0.251,
+      "ondergrens": -0.424,
+      "historisch": 0.073
+     }
+    ]
+   },
+   "ZILVER": {
+    "regime": "Zijwaarts, normale volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.202R bij 1.5x kosten, ondergrens -0.284R; P3: train -0.186R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P1: te weinig data (132 train, 29 validatie; minimaal 30/30); P2: validatie -0.204R bij 1.5x kosten, ondergrens -0.549R; P3: train -0.245R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.168R bij 1.5x kosten, ondergrens -0.294R; P3: train -0.148R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P2: validatie -0.267R bij 1.5x kosten, ondergrens -0.402R; P4: Deflated Sharpe 0.00 (< 0.95, 40 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 131,
+      "nieuw": -0.118,
+      "ondergrens": -0.22,
+      "historisch": -0.141
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 107,
+      "nieuw": -0.15,
+      "ondergrens": -0.261,
+      "historisch": -0.178
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 43,
+      "nieuw": -0.184,
+      "ondergrens": -0.332,
+      "historisch": 0.011
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 29,
+      "nieuw": -0.154,
+      "ondergrens": -0.341,
+      "historisch": -0.229
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 3,
+      "n": 33,
+      "nieuw": -0.226,
+      "ondergrens": -0.383,
+      "historisch": -0.037
+     }
+    ]
+   },
+   "OLIE": {
+    "regime": "Zijwaarts, lage volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: te weinig data (124 train, 20 validatie; minimaal 30/30); P2: validatie +0.087R bij 1.5x kosten, ondergrens -0.284R; P3: train -0.102R; P4: Deflated Sharpe 0.00 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.074R bij 1.5x kosten, ondergrens -0.248R; P4: Deflated Sharpe 0.03 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.294R bij 1.5x kosten, ondergrens -0.684R; P3: train -0.149R; P4: Deflated Sharpe 0.00 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.249R bij 1.5x kosten, ondergrens -0.363R; P3: train -0.063R; P4: Deflated Sharpe 0.00 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P1: te weinig data (117 train, 24 validatie; minimaal 30/30); P2: validatie -0.214R bij 1.5x kosten, ondergrens -0.598R; P4: Deflated Sharpe 0.16 (< 0.95, 54 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 20,
+      "nieuw": 0.109,
+      "ondergrens": -0.124,
+      "historisch": -0.073
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 6,
+      "n": 65,
+      "nieuw": -0.045,
+      "ondergrens": -0.209,
+      "historisch": 0.039
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 137,
+      "nieuw": -0.22,
+      "ondergrens": -0.314,
+      "historisch": -0.079
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 30,
+      "nieuw": -0.263,
+      "ondergrens": -0.449,
+      "historisch": -0.159
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 6,
+      "n": 24,
+      "nieuw": -0.18,
+      "ondergrens": -0.493,
+      "historisch": 0.189
+     }
+    ]
+   },
+   "AAPL": {
+    "regime": "Zijwaarts, normale volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.138R bij 1.5x kosten, ondergrens -0.367R; P3: train -0.131R; P4: Deflated Sharpe 0.00 (< 0.95, 32 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P2: validatie -0.156R bij 1.5x kosten, ondergrens -0.280R; P3: train -0.039R; P4: Deflated Sharpe 0.00 (< 0.95, 32 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.187R bij 1.5x kosten, ondergrens -0.357R; P3: train -0.164R; P4: Deflated Sharpe 0.00 (< 0.95, 32 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Mean reversion",
+      "varianten": 3,
+      "n": 46,
+      "nieuw": -0.11,
+      "ondergrens": -0.195,
+      "historisch": -0.034
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 31,
+      "nieuw": -0.092,
+      "ondergrens": -0.199,
+      "historisch": -0.126
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 47,
+      "nieuw": -0.142,
+      "ondergrens": -0.224,
+      "historisch": -0.161
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 8,
+      "nieuw": -0.037,
+      "ondergrens": -0.224,
+      "historisch": -0.109
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 10,
+      "nieuw": -0.268,
+      "ondergrens": -0.421,
+      "historisch": -0.131
+     }
+    ]
+   },
+   "NVDA": {
+    "regime": "Zijwaarts, hoge volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.089R bij 1.5x kosten, ondergrens -0.205R; P3: train -0.085R; P4: Deflated Sharpe 0.00 (< 0.95, 34 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.077R bij 1.5x kosten, ondergrens -0.184R; P3: train -0.021R; P4: Deflated Sharpe 0.00 (< 0.95, 34 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 8,
+      "nieuw": 0.089,
+      "ondergrens": -0.086,
+      "historisch": -0.059
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 4,
+      "n": 34,
+      "nieuw": -0.051,
+      "ondergrens": -0.147,
+      "historisch": -0.026
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 49,
+      "nieuw": -0.053,
+      "ondergrens": -0.154,
+      "historisch": -0.079
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 21,
+      "nieuw": -0.132,
+      "ondergrens": -0.277,
+      "historisch": -0.157
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 4,
+      "nieuw": -0.127,
+      "ondergrens": -0.487,
+      "historisch": 0.049
+     }
+    ]
+   },
+   "MSFT": {
+    "regime": "Downtrend, hoge volatiliteit",
+    "keuze": "Geen trade",
+    "variant": "",
+    "gewisseld": false,
+    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
+    "afgewezen": [
+     {
+      "strategie": "Trend volgen",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Momentum",
+      "reden": "P2: validatie -0.083R bij 1.5x kosten, ondergrens -0.220R; P3: train -0.093R; P4: Deflated Sharpe 0.00 (< 0.95, 29 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Mean reversion",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     },
+     {
+      "strategie": "Breakout",
+      "reden": "P2: validatie -0.140R bij 1.5x kosten, ondergrens -0.278R; P3: train -0.083R; P4: Deflated Sharpe 0.00 (< 0.95, 29 varianten geprobeerd); P5: zonder de 5 beste validatietrades niet positief"
+     },
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "reden": "P1: geen variant handelt vaak genoeg (30 trades in train en naar verwachting 30 per 180 dagen)"
+     }
+    ],
+    "getest": [
+     {
+      "strategie": "Volatiliteit (squeeze)",
+      "varianten": 2,
+      "n": 20,
+      "nieuw": 0.015,
+      "ondergrens": -0.122,
+      "historisch": -0.163
+     },
+     {
+      "strategie": "Momentum",
+      "varianten": 2,
+      "n": 32,
+      "nieuw": -0.049,
+      "ondergrens": -0.159,
+      "historisch": -0.086
+     },
+     {
+      "strategie": "Breakout",
+      "varianten": 2,
+      "n": 46,
+      "nieuw": -0.105,
+      "ondergrens": -0.207,
+      "historisch": -0.086
+     },
+     {
+      "strategie": "Mean reversion",
+      "varianten": 2,
+      "n": 8,
+      "nieuw": -0.047,
+      "ondergrens": -0.257,
+      "historisch": 0.038
+     },
+     {
+      "strategie": "Trend volgen",
+      "varianten": 2,
+      "n": 8,
+      "nieuw": -0.161,
+      "ondergrens": -0.305,
+      "historisch": -0.149
+     }
+    ]
+   }
+  }
  }
 ]
