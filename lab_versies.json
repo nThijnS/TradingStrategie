@@ -876,6 +876,30 @@
    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
    "geblokkeerd": {},
    "onderzoek": null
+  },
+  {
+   "sinds": "2026-12-11",
+   "status": "onderzoek",
+   "strategie": null,
+   "titel": "Onderzoek: Breakout (geen orders)",
+   "variant": null,
+   "variant_key": null,
+   "variant_txt": "",
+   "ondergrens": null,
+   "n": 0,
+   "reden": "geen strategie haalt de poort; breakout is in train en validatie positief en wordt gevolgd zonder orders",
+   "geblokkeerd": {},
+   "onderzoek": {
+    "strategie": "breakout",
+    "titel": "Breakout",
+    "variant_key": "{\"n\": 48, \"sm\": 1.5, \"tp\": 3.0}",
+    "variant_txt": "kanaal 48 uur, stop 1.5xATR, doel 3R",
+    "redenen": [
+     "P2: validatie +0.011R bij 1.5x kosten, ondergrens -0.163R",
+     "P4: Deflated Sharpe 0.10 (< 0.95, 91 varianten geprobeerd)",
+     "P5: zonder de 5 beste validatietrades niet positief"
+    ]
+   }
   }
  ],
  "ZILVER": [
@@ -1070,6 +1094,30 @@
    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze",
    "geblokkeerd": {},
    "onderzoek": null
+  },
+  {
+   "sinds": "2026-12-11",
+   "status": "onderzoek",
+   "strategie": null,
+   "titel": "Onderzoek: Momentum (geen orders)",
+   "variant": null,
+   "variant_key": null,
+   "variant_txt": "",
+   "ondergrens": null,
+   "n": 0,
+   "reden": "geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders",
+   "geblokkeerd": {},
+   "onderzoek": {
+    "strategie": "momentum",
+    "titel": "Momentum",
+    "variant_key": "{\"er\": 0.4, \"lb\": 15, \"sm\": 1.5, \"tp\": 3.0}",
+    "variant_txt": "efficiëntie > 0.4, stop 1.5xATR, lookback 15, doel 3R",
+    "redenen": [
+     "P2: validatie -0.021R bij 1.5x kosten, ondergrens -0.240R",
+     "P4: Deflated Sharpe 0.04 (< 0.95, 54 varianten geprobeerd)",
+     "P5: zonder de 5 beste validatietrades niet positief"
+    ]
+   }
   }
  ],
  "AAPL": [

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10T04:54-05:00",
+ "bijgewerkt": "2026-12-11T06:03-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -80,9 +80,9 @@
    },
    "sinds": "2026-12-05",
    "selectie": {
-    "status": "pauze",
+    "status": "onderzoek",
     "strategie": null,
-    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze"
+    "reden": "geen strategie haalt de poort; breakout is in train en validatie positief en wordt gevolgd zonder orders"
    }
   }
  }
