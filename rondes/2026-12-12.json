@@ -1,0 +1,380 @@
+{
+ "briefing": "MarktRadar 2026-12-12\nOLIE: GEEN_ACTIE. Geen richting met bron gevonden.\nNVDA: GEEN_ACTIE. Geen richting met bron gevonden.\nES: GEEN_ACTIE. Geen richting met bron gevonden.\nDAX: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "OLIE",
+  "NVDA",
+  "ES",
+  "DAX"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "OLIE",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "NVDA",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "ES",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "DAX",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-12T03:54:30Z",
+ "ronde_id": "2026-12-12",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.18), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Lage volatiliteit (hoger dan 15% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 76.95, vorige dag 81.04-83.11, 20 dagen 79.07-88.09.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.27), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-11T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 95% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-11T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 127.44, vorige dag 125.08-132.89, 20 dagen 124.5-171.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-11T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.18), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 71% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 7068.75, vorige dag 7030.5-7297.5, 20 dagen 6898-7440.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.27), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ^GDAXI",
+       "tijdstip": "2026-12-11T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/^GDAXI"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "DAX",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 64% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ^GDAXI",
+       "tijdstip": "2026-12-11T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/^GDAXI"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "DAX",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 25271.3, vorige dag 25594.8-25952.2, 20 dagen 24698.2-26832.8.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ^GDAXI",
+       "tijdstip": "2026-12-11T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/^GDAXI"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "DAX",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-11T22:00:00Z",
+   "gemaakt_op": "2026-12-12T03:54:30Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-12"
+  },
+  "news": {
+   "bevindingen": [],
+   "bot": "news",
+   "data_tot": "2026-12-12T03:54:30Z",
+   "gemaakt_op": "2026-12-12T03:54:30Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-12"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -5.43% (beweging hoger dan 96% van de historie), volatiliteit 91%, volume 59%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.959
+    },
+    {
+     "bewering": "Opvallend: 24 uur +1.60% (beweging hoger dan 52% van de historie), volatiliteit 83%, volume 92%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-11T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.921
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.40% (beweging hoger dan 45% van de historie), volatiliteit 92%, volume 92%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-11T22:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.916
+    },
+    {
+     "bewering": "Opvallend: 24 uur -1.28% (beweging hoger dan 78% van de historie), volatiliteit 91%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ^GDAXI",
+       "tijdstip": "2026-12-11T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/^GDAXI"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "DAX",
+     "richting": "geen",
+     "zekerheid": 0.906
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-12T03:00:00Z",
+   "gemaakt_op": "2026-12-12T03:54:30Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-12"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 72% long. Nog geen vergelijking: 24 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-12T03:54:29Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 96% long. Nog geen vergelijking: 24 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-12T03:54:29Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 78% long. Nog geen vergelijking: 24 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-12T03:54:29Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 68% long. Nog geen vergelijking: 24 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-12T03:54:29Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "DAX",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-12T03:54:29Z",
+   "gemaakt_op": "2026-12-12T03:54:30Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-12"
+  },
+  "skeptic": {
+   "bevindingen": [],
+   "bot": "skeptic",
+   "data_tot": "2026-12-12T03:54:30Z",
+   "gemaakt_op": "2026-12-12T03:54:30Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-12",
+   "veto": []
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": []
+}
