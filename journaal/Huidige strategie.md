@@ -1,19 +1,19 @@
 # Huidige strategie
 
-Bijgewerkt: 2026-12-13 04:16 NY. De bot kiest dit per markt zelf uit alle strategieën (ICT is er één van) met een vaste poort tegen overfitting; zie learning/selector.py.
+Bijgewerkt: 2026-12-14 04:39 NY. De bot kiest dit per markt zelf uit alle strategieën (ICT is er één van) met een vaste poort tegen overfitting; zie learning/selector.py.
 
 | markt | status | strategie | ondergrens validatie | sinds | reden |
 |---|---|---|---|---|---|
 | BTC | onderzoek | Onderzoek: Momentum (geen orders)  | - | 2026-12-03 | geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders |
+| DAX | onderzoek | Onderzoek: Momentum (geen orders)  | - | 2026-12-14 | geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders |
 | ES | onderzoek | Onderzoek: Momentum (geen orders)  | - | 2026-11-02 | geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders |
 | EURUSD | onderzoek | Onderzoek: Volatiliteit (squeeze) (geen orders)  | - | 2026-11-02 | geen strategie haalt de poort; volatiliteit is in train en validatie positief en wordt gevolgd zonder orders |
+| GBPUSD | onderzoek | Onderzoek: Trend volgen (geen orders)  | - | 2026-12-14 | geen strategie haalt de poort; trend is in train en validatie positief en wordt gevolgd zonder orders |
+| GOUD | onderzoek | Onderzoek: Volatiliteit (squeeze) (geen orders)  | - | 2026-12-14 | geen strategie haalt de poort; volatiliteit is in train en validatie positief en wordt gevolgd zonder orders |
 | NQ | onderzoek | Onderzoek: Trend volgen (geen orders)  | - | 2026-11-04 | geen strategie haalt de poort; trend is in train en validatie positief en wordt gevolgd zonder orders |
-| USDJPY | onderzoek | Onderzoek: Volatiliteit (squeeze) (geen orders)  | - | 2026-11-09 | geen strategie haalt de poort; volatiliteit is in train en validatie positief en wordt gevolgd zonder orders |
+| USDJPY | onderzoek | Onderzoek: Momentum (geen orders)  | - | 2026-12-14 | geen strategie haalt de poort; momentum is in train en validatie positief en wordt gevolgd zonder orders |
 | AAPL | pauze | Geen trade  | - | 2026-10-30 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
-| DAX | pauze | Geen trade  | - | 2026-12-10 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
 | ETH | pauze | Geen trade  | - | 2026-11-24 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
-| GBPUSD | pauze | Geen trade  | - | 2026-11-03 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
-| GOUD | pauze | Geen trade  | - | 2026-12-13 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
 | MSFT | pauze | Geen trade  | - | 2026-10-30 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
 | NVDA | pauze | Geen trade  | - | 2026-11-02 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |
 | OLIE | pauze | Geen trade  | - | 2026-12-12 | geen strategie haalt de poort en geen is in beide perioden positief: pauze |

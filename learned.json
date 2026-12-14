@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T04:16-05:00",
+ "bijgewerkt": "2026-12-14T04:39-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -16,11 +16,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP 1.5 · NY AM + London · bias geen",
    "score": {
-    "n": 46,
-    "gem": 0.1,
-    "score": -0.172,
-    "win": 0.522,
-    "totaal": 4.59
+    "n": 45,
+    "gem": 0.128,
+    "score": -0.169,
+    "win": 0.533,
+    "totaal": 5.76
    },
    "sinds": "2026-10-30",
    "selectie": {
@@ -80,9 +80,9 @@
    },
    "sinds": "2026-12-05",
    "selectie": {
-    "status": "pauze",
+    "status": "onderzoek",
     "strategie": null,
-    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze"
+    "reden": "geen strategie haalt de poort; volatiliteit is in train en validatie positief en wordt gevolgd zonder orders"
    }
   }
  }
