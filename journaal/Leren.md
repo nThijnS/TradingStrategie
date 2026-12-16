@@ -1,5 +1,55 @@
 # Leren
 
+## 2026-12-16 04:35 NY
+
+### NQ (ICT-varianten, ter informatie): gewisseld naar een duidelijk betere variant
+Geheugen: 1832 uitkomsten.
+
+| variant | trades | win | gem R | score | totaal R |
+|---|---|---|---|---|---|
+| basis · TP 2.0 · NY AM + London · bias 1H mee | 69 | 42% | +0.544 | +0.212 | +3.3 |
+| basis · TP 2.0 · alle sessies · bias 1H mee | 77 | 40% | +0.455 | +0.136 | -1.1 |
+| strenger · TP 2.0 · NY AM + London · bias 1H mee | 63 | 46% | +0.474 | +0.121 | +8.0 |
+| basis · TP 1.5 · NY AM + London · bias 1H mee | 69 | 48% | +0.374 | +0.090 | +4.4 |
+| basis · TP 1.5 · alle sessies · bias 1H mee | 77 | 47% | +0.359 | +0.087 | +2.7 |
+| basis · TP DOL · NY AM + London · bias 1H mee | 69 | 45% | +0.378 | +0.069 | +4.2 |
+| strenger · TP 2.0 · alle sessies · bias 1H mee | 71 | 44% | +0.383 | +0.048 | +3.6 |
+| strenger · TP 1.5 · alle sessies · bias 1H mee | 71 | 51% | +0.307 | +0.019 | +9.7 |
+
+Controle op de laatste 60 dagen (alleen ter informatie, verandert de keuze niet): train +0.012R over 65 trades, nieuw +1.397R over 4 trades.
+
+### EURUSD (ICT-varianten, ter informatie): gewisseld naar een duidelijk betere variant; score <= 0 of te weinig trades: markt op pauze
+Geheugen: 2012 uitkomsten.
+
+| variant | trades | win | gem R | score | totaal R |
+|---|---|---|---|---|---|
+| strenger · TP 1.0 · alle sessies · bias 1H mee | 72 | 56% | +0.154 | -0.045 | +1.4 |
+| strenger · TP 1.0 · NY AM + London · bias 1H mee | 63 | 57% | +0.142 | -0.072 | +4.1 |
+| basis · TP 1.0 · alle sessies · bias 1H mee | 84 | 55% | +0.077 | -0.115 | +1.1 |
+| basis · TP 1.0 · NY AM + London · bias 1H mee | 75 | 56% | +0.059 | -0.148 | +3.8 |
+| strenger · TP 1.0 · NY AM + London · bias geen | 164 | 52% | -0.040 | -0.188 | -6.7 |
+| strenger · TP 1.5 · NY AM + London · bias geen | 164 | 44% | -0.056 | -0.233 | +0.2 |
+| strenger · TP 1.5 · alle sessies · bias 1H mee | 72 | 44% | +0.015 | -0.235 | -2.5 |
+| strenger · TP 1.0 · alle sessies · bias geen | 194 | 53% | -0.111 | -0.250 | -6.7 |
+
+Controle op de laatste 60 dagen (alleen ter informatie, verandert de keuze niet): train +0.001R over 68 trades, nieuw +0.420R over 4 trades.
+
+### GOUD (ICT-varianten, ter informatie): gewisseld naar een duidelijk betere variant
+Geheugen: 1276 uitkomsten.
+
+| variant | trades | win | gem R | score | totaal R |
+|---|---|---|---|---|---|
+| basis · TP 2.0 · NY AM · bias geen | 64 | 52% | +0.635 | +0.307 | +17.9 |
+| basis · TP 2.0 · NY AM + London · bias geen | 127 | 39% | +0.560 | +0.291 | -5.6 |
+| basis · TP 1.0 · alle sessies · bias 1H mee | 59 | 46% | +0.495 | +0.260 | -8.8 |
+| basis · TP 2.0 · alle sessies · bias geen | 150 | 37% | +0.463 | +0.212 | -12.0 |
+| basis · TP DOL · NY AM · bias geen | 64 | 52% | +0.469 | +0.175 | +11.6 |
+| basis · TP 2.0 · NY AM + London · bias 1H mee | 48 | 42% | +0.624 | +0.164 | -6.1 |
+| basis · TP 1.5 · NY AM · bias geen | 64 | 52% | +0.430 | +0.157 | +9.1 |
+| basis · TP 1.5 · NY AM + London · bias geen | 127 | 42% | +0.375 | +0.151 | -8.6 |
+
+Controle op de laatste 60 dagen (alleen ter informatie, verandert de keuze niet): train +0.068R over 60 trades, nieuw +1.490R over 4 trades.
+
 ## 2026-12-15 10:36 NY
 
 ### NQ (ICT-varianten, ter informatie): gewisseld naar een duidelijk betere variant
