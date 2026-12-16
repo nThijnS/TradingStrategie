@@ -1,0 +1,630 @@
+{
+ "briefing": "MarktRadar 2026-12-16\nES: GEEN_ACTIE. Geen richting met bron gevonden.\nNVDA: GEEN_ACTIE. Geen richting met bron gevonden.\nEURUSD: GEEN_ACTIE. Geen richting met bron gevonden.\nGBPUSD: GEEN_ACTIE. Veto van de Skeptic: Zwaar agendapunt binnen 24 uur (GBP CPI y/y om 07:00 UTC); dat kan de richting omdraaien.\nGOUD: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "ES",
+  "NVDA",
+  "EURUSD",
+  "GBPUSD",
+  "GOUD"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "ES",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "NVDA",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "EURUSD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "GBPUSD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Veto van de Skeptic: Zwaar agendapunt binnen 24 uur (GBP CPI y/y om 07:00 UTC); dat kan de richting omdraaien.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "GOUD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-16T04:55:26Z",
+ "ronde_id": "2026-12-16",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.22), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 80% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 7005.25, vorige dag 6945.5-7126, 20 dagen 6945.5-7438.25.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.26), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-15T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 92% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-15T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 119.13, vorige dag 123.55-129.67, 20 dagen 123.55-171.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-15T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Signaal op de laatste candle: Momentum short, Breakout short. Niet door de poort, dus geen bewijs.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-15T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.37), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 77% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1.07458, vorige dag 1.07285-1.07817, 20 dagen 1.07285-1.10132.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.48), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "omlaag",
+     "zekerheid": 0.545
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 52% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1.28231, vorige dag 1.28139-1.28637, 20 dagen 1.28139-1.32079.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.08), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 73% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 3710.9, vorige dag 3677.1-3748.2, 20 dagen 3453.8-3881.2.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-16T04:00:00Z",
+   "gemaakt_op": "2026-12-16T04:55:26Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-16"
+  },
+  "news": {
+   "bevindingen": [
+    {
+     "bewering": "Agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: GBP CPI y/y om 07:00 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "news",
+   "data_tot": "2026-12-16T04:55:26Z",
+   "gemaakt_op": "2026-12-16T04:55:26Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-16"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -1.33% (beweging hoger dan 88% van de historie), volatiliteit 94%, volume 92%, agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.937
+    },
+    {
+     "bewering": "Opvallend: 24 uur -3.58% (beweging hoger dan 86% van de historie), volatiliteit 85%, volume 92%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-15T21:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.92
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.04% (beweging hoger dan 11% van de historie), volatiliteit 64%, volume onbekend, agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.9
+    },
+    {
+     "bewering": "Opvallend: 24 uur -0.15% (beweging hoger dan 38% van de historie), volatiliteit 50%, volume onbekend, agenda: GBP CPI y/y om 07:00 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.9
+    },
+    {
+     "bewering": "Opvallend: 24 uur -0.14% (beweging hoger dan 10% van de historie), volatiliteit 80%, volume 2%, agenda: USD Core Retail Sales m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GC=F",
+       "tijdstip": "2026-12-16T04:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.9
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-16T04:00:00Z",
+   "gemaakt_op": "2026-12-16T04:55:26Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-16"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 80% long. Nog geen vergelijking: 26 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-16T04:55:25Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 95% long. Nog geen vergelijking: 26 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-16T04:55:25Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 65% long. Nog geen vergelijking: 26 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-16T04:55:25Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 65% long. Nog geen vergelijking: 26 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-16T04:55:25Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 71% long. Nog geen vergelijking: 26 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-16T04:55:25Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GOUD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-16T04:55:25Z",
+   "gemaakt_op": "2026-12-16T04:55:26Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-16"
+  },
+  "skeptic": {
+   "bevindingen": [
+    {
+     "bewering": "Tegenbewijs: Zwaar agendapunt binnen 24 uur (GBP CPI y/y om 07:00 UTC); dat kan de richting omdraaien.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-16T04:55:26Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "skeptic",
+   "data_tot": "2026-12-16T04:55:26Z",
+   "gemaakt_op": "2026-12-16T04:55:26Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-16",
+   "veto": [
+    {
+     "markt": "GBPUSD",
+     "reden": "Zwaar agendapunt binnen 24 uur (GBP CPI y/y om 07:00 UTC); dat kan de richting omdraaien."
+    }
+   ]
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": [
+  {
+   "bron": "charts",
+   "horizon": "1d",
+   "id": "2026-12-16:charts:GBPUSD:0",
+   "markt": "GBPUSD",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-16T04:55:26Z",
+   "zekerheid": 0.545
+  }
+ ]
+}
