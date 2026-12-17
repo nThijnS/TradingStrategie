@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T04:36-05:00",
+ "bijgewerkt": "2026-12-16T20:53-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -43,11 +43,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP DOL · NY AM + London · bias geen",
    "score": {
-    "n": 35,
-    "gem": -0.224,
+    "n": 37,
+    "gem": -0.266,
     "score": -0.54,
-    "win": 0.314,
-    "totaal": -7.83
+    "win": 0.297,
+    "totaal": -9.85
    },
    "sinds": "2026-11-02",
    "selectie": {
@@ -59,30 +59,29 @@
   "GOUD": {
    "actief": false,
    "cfg": {
-    "disp_pct": 0.7,
-    "disp_atr": 1.5,
+    "disp_pct": 0.6,
+    "disp_atr": 1.2,
     "tp_mode": "R",
-    "tp_r": 2.0
+    "tp_r": 1.5
    },
    "kans_sess": [
-    "London",
     "NY AM",
-    "NY PM"
+    "London"
    ],
    "need_bias_b": false,
-   "variant": "strenger · TP 2.0 · alle sessies · bias geen",
+   "variant": "basis · TP 1.5 · NY AM + London · bias geen",
    "score": {
-    "n": 28,
-    "gem": 0.198,
-    "score": -0.017,
-    "win": 0.464,
-    "totaal": 5.55
+    "n": 27,
+    "gem": 0.246,
+    "score": -0.027,
+    "win": 0.556,
+    "totaal": 6.63
    },
    "sinds": "2026-12-05",
    "selectie": {
-    "status": "pauze",
+    "status": "onderzoek",
     "strategie": null,
-    "reden": "geen strategie haalt de poort en geen is in beide perioden positief: pauze"
+    "reden": "geen strategie haalt de poort; breakout is in train en validatie positief en wordt gevolgd zonder orders"
    }
   }
  }
