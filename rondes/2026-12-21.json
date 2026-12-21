@@ -1,0 +1,222 @@
+{
+ "briefing": "MarktRadar 2026-12-21\nNVDA: GEEN_ACTIE. Geen richting met bron gevonden.\nAAPL: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "NVDA",
+  "AAPL"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "NVDA",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "AAPL",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-21T20:00:45Z",
+ "ronde_id": "2026-12-21",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.11), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 89% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 140.67, vorige dag 134.57-141.715, 20 dagen 118.25-171.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.02), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 25% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 340.87, vorige dag 326.33-338.6, 20 dagen 323.2-359.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-21T19:30:00Z",
+   "gemaakt_op": "2026-12-21T20:00:45Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-21"
+  },
+  "news": {
+   "bevindingen": [],
+   "bot": "news",
+   "data_tot": "2026-12-21T20:00:45Z",
+   "gemaakt_op": "2026-12-21T20:00:45Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-21"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -0.40% (beweging hoger dan 13% van de historie), volatiliteit 77%, volume 98%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.976
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.84% (beweging hoger dan 47% van de historie), volatiliteit 61%, volume 96%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-21T19:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.964
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-21T20:00:00Z",
+   "gemaakt_op": "2026-12-21T20:00:45Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-21"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 94% long. Nog geen vergelijking: 29 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-21T20:00:45Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 92% long. Nog geen vergelijking: 29 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-21T20:00:45Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-21T20:00:45Z",
+   "gemaakt_op": "2026-12-21T20:00:45Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-21"
+  },
+  "skeptic": {
+   "bevindingen": [],
+   "bot": "skeptic",
+   "data_tot": "2026-12-21T20:00:45Z",
+   "gemaakt_op": "2026-12-21T20:00:45Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-21",
+   "veto": []
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": []
+}
