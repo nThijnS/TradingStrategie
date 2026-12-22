@@ -1,0 +1,558 @@
+{
+ "briefing": "MarktRadar 2026-12-22\nNVDA: GEEN_ACTIE. Geen richting met bron gevonden.\nAAPL: GEEN_ACTIE. Geen richting met bron gevonden.\nES: GEEN_ACTIE. Geen richting met bron gevonden.\nEURUSD: GEEN_ACTIE. Geen richting met bron gevonden.\nGBPUSD: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "NVDA",
+  "AAPL",
+  "ES",
+  "EURUSD",
+  "GBPUSD"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "NVDA",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "AAPL",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "ES",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "EURUSD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "GBPUSD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-22T17:49:14Z",
+ "ronde_id": "2026-12-22",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.31), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 90% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 134.105, vorige dag 140.19-145.93, 20 dagen 118.25-171.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Signaal op de laatste candle: Mean reversion long, Volatiliteit (squeeze) short. Niet door de poort, dus geen bewijs.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.12), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 30% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 340.86, vorige dag 336.11-342.59, 20 dagen 323.2-359.5.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.01), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 83% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 7365.5, vorige dag 7354.5-7434.5, 20 dagen 6922.25-7438.25.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.36), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 89% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1.07043, vorige dag 1.06735-1.07216, 20 dagen 1.06655-1.09951.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.52), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 72% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1.27889, vorige dag 1.27593-1.28026, 20 dagen 1.2722-1.31351.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-22T17:30:00Z",
+   "gemaakt_op": "2026-12-22T17:49:14Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-22"
+  },
+  "news": {
+   "bevindingen": [
+    {
+     "bewering": "Agenda: USD Core PCE Price Index m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Final GDP q/q om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Core PCE Price Index m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Final GDP q/q om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Core PCE Price Index m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Agenda: USD Final GDP q/q om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "news",
+   "data_tot": "2026-12-22T17:49:14Z",
+   "gemaakt_op": "2026-12-22T17:49:14Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-22"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -5.22% (beweging hoger dan 94% van de historie), volatiliteit 86%, volume 97%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.968
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.44% (beweging hoger dan 27% van de historie), volatiliteit 27%, volume 91%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h AAPL",
+       "tijdstip": "2026-12-22T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/AAPL"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.908
+    },
+    {
+     "bewering": "Opvallend: 24 uur -0.36% (beweging hoger dan 38% van de historie), volatiliteit 39%, volume 18%, agenda: USD Core PCE Price Index m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h ES=F",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.9
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.05% (beweging hoger dan 13% van de historie), volatiliteit 82%, volume onbekend, agenda: USD Core PCE Price Index m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.9
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.10% (beweging hoger dan 28% van de historie), volatiliteit 81%, volume onbekend, agenda: USD Core PCE Price Index m/m om 13:30 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-22T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.9
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-22T17:30:00Z",
+   "gemaakt_op": "2026-12-22T17:49:14Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-22"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 94% long. Nog geen vergelijking: 30 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 91% long. Nog geen vergelijking: 30 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "AAPL",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 68% long. Nog geen vergelijking: 30 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ES",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 65% long. Nog geen vergelijking: 30 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 63% long. Nog geen vergelijking: 30 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-22T17:49:14Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-22T17:49:14Z",
+   "gemaakt_op": "2026-12-22T17:49:14Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-22"
+  },
+  "skeptic": {
+   "bevindingen": [],
+   "bot": "skeptic",
+   "data_tot": "2026-12-22T17:49:14Z",
+   "gemaakt_op": "2026-12-22T17:49:14Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-22",
+   "veto": []
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": []
+}
