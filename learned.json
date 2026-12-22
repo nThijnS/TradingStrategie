@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T19:37-05:00",
+ "bijgewerkt": "2026-12-21T21:50-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -16,11 +16,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP 1.5 · NY AM + London · bias geen",
    "score": {
-    "n": 45,
-    "gem": 0.072,
-    "score": -0.202,
-    "win": 0.511,
-    "totaal": 3.22
+    "n": 44,
+    "gem": 0.041,
+    "score": -0.212,
+    "win": 0.5,
+    "totaal": 1.81
    },
    "sinds": "2026-10-30",
    "selectie": {
@@ -43,11 +43,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP DOL · NY AM + London · bias geen",
    "score": {
-    "n": 36,
-    "gem": -0.244,
-    "score": -0.532,
-    "win": 0.306,
-    "totaal": -8.8
+    "n": 35,
+    "gem": -0.223,
+    "score": -0.527,
+    "win": 0.314,
+    "totaal": -7.79
    },
    "sinds": "2026-11-02",
    "selectie": {
@@ -71,11 +71,11 @@
    "need_bias_b": false,
    "variant": "basis · TP 1.5 · NY AM + London · bias geen",
    "score": {
-    "n": 28,
-    "gem": 0.199,
-    "score": -0.03,
-    "win": 0.536,
-    "totaal": 5.58
+    "n": 29,
+    "gem": 0.156,
+    "score": -0.017,
+    "win": 0.517,
+    "totaal": 4.51
    },
    "sinds": "2026-12-05",
    "selectie": {
