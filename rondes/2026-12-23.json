@@ -1,0 +1,237 @@
+{
+ "briefing": "MarktRadar 2026-12-23\nNVDA: GEEN_ACTIE. Geen richting met bron gevonden.\nUSDJPY: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "NVDA",
+  "USDJPY"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "NVDA",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "USDJPY",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-23T17:41:31Z",
+ "ronde_id": "2026-12-23",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.21), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-23T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Hoge volatiliteit (hoger dan 89% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-23T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 136.58, vorige dag 133.89-136.45, 20 dagen 118.25-159.98.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-23T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Uptrend (efficiëntie 0.44), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h JPY=X",
+       "tijdstip": "2026-12-23T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/JPY=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "USDJPY",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 29% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h JPY=X",
+       "tijdstip": "2026-12-23T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/JPY=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "USDJPY",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 161.885, vorige dag 161.358-161.803, 20 dagen 158.656-162.264.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h JPY=X",
+       "tijdstip": "2026-12-23T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/JPY=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "USDJPY",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-23T17:30:00Z",
+   "gemaakt_op": "2026-12-23T17:41:31Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-23"
+  },
+  "news": {
+   "bevindingen": [
+    {
+     "bewering": "Agenda: JPY BOJ Gov Ueda Speaks om 01:05 UTC.",
+     "bronnen": [
+      {
+       "naam": "Forex Factory",
+       "tijdstip": "2026-12-23T17:41:31Z",
+       "url": "https://www.forexfactory.com/calendar"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "USDJPY",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "news",
+   "data_tot": "2026-12-23T17:41:31Z",
+   "gemaakt_op": "2026-12-23T17:41:31Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-23"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur +1.85% (beweging hoger dan 58% van de historie), volatiliteit 67%, volume 92%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h NVDA",
+       "tijdstip": "2026-12-23T17:30:00Z",
+       "url": "https://finance.yahoo.com/quote/NVDA"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.917
+    },
+    {
+     "bewering": "Opvallend: 24 uur +0.15% (beweging hoger dan 44% van de historie), volatiliteit 2%, volume onbekend, agenda: JPY BOJ Gov Ueda Speaks om 01:05 UTC.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h JPY=X",
+       "tijdstip": "2026-12-23T17:00:00Z",
+       "url": "https://finance.yahoo.com/quote/JPY=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "USDJPY",
+     "richting": "geen",
+     "zekerheid": 0.9
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-23T17:30:00Z",
+   "gemaakt_op": "2026-12-23T17:41:31Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-23"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 95% long. Nog geen vergelijking: 31 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-23T17:41:30Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "NVDA",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 41% long. Nog geen vergelijking: 31 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-23T17:41:30Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "USDJPY",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-23T17:41:30Z",
+   "gemaakt_op": "2026-12-23T17:41:31Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-23"
+  },
+  "skeptic": {
+   "bevindingen": [],
+   "bot": "skeptic",
+   "data_tot": "2026-12-23T17:41:31Z",
+   "gemaakt_op": "2026-12-23T17:41:31Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-23",
+   "veto": []
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": []
+}
