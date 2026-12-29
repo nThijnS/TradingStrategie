@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T20:30-05:00",
+ "bijgewerkt": "2026-12-28T22:55-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -16,11 +16,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP 1.5 · NY AM + London · bias geen",
    "score": {
-    "n": 45,
-    "gem": 0.016,
-    "score": -0.245,
-    "win": 0.489,
-    "totaal": 0.73
+    "n": 44,
+    "gem": 0.0,
+    "score": -0.265,
+    "win": 0.477,
+    "totaal": 0.02
    },
    "sinds": "2026-10-30",
    "selectie": {
@@ -43,11 +43,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP DOL · NY AM + London · bias geen",
    "score": {
-    "n": 33,
-    "gem": -0.278,
-    "score": -0.536,
-    "win": 0.303,
-    "totaal": -9.17
+    "n": 34,
+    "gem": -0.241,
+    "score": -0.507,
+    "win": 0.324,
+    "totaal": -8.19
    },
    "sinds": "2026-11-02",
    "selectie": {
@@ -59,23 +59,24 @@
   "GOUD": {
    "actief": false,
    "cfg": {
-    "disp_pct": 0.6,
-    "disp_atr": 1.2,
+    "disp_pct": 0.7,
+    "disp_atr": 1.5,
     "tp_mode": "R",
-    "tp_r": 1.5
+    "tp_r": 2.0
    },
    "kans_sess": [
+    "London",
     "NY AM",
-    "London"
+    "NY PM"
    ],
    "need_bias_b": false,
-   "variant": "basis · TP 1.5 · NY AM + London · bias geen",
+   "variant": "strenger · TP 2.0 · alle sessies · bias geen",
    "score": {
-    "n": 29,
-    "gem": 0.155,
+    "n": 28,
+    "gem": 0.197,
     "score": -0.034,
-    "win": 0.517,
-    "totaal": 4.5
+    "win": 0.464,
+    "totaal": 5.51
    },
    "sinds": "2026-12-05",
    "selectie": {
