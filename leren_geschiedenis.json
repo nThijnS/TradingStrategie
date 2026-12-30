@@ -2457,5 +2457,43 @@
     }
    }
   }
+ },
+ {
+  "t": "2026-12-29T21:06-05:00",
+  "keuze": {
+   "EURUSD": {
+    "variant": "strenger · TP 1.5 · NY AM + London · bias geen",
+    "actief": false,
+    "score": {
+     "n": 45,
+     "gem": -0.024,
+     "score": -0.303,
+     "win": 0.467,
+     "totaal": -1.07
+    }
+   },
+   "NQ": {
+    "variant": "strenger · TP DOL · NY AM + London · bias geen",
+    "actief": false,
+    "score": {
+     "n": 35,
+     "gem": -0.153,
+     "score": -0.498,
+     "win": 0.343,
+     "totaal": -5.37
+    }
+   },
+   "GOUD": {
+    "variant": "strenger · TP 2.0 · alle sessies · bias geen",
+    "actief": false,
+    "score": {
+     "n": 28,
+     "gem": 0.197,
+     "score": -0.034,
+     "win": 0.464,
+     "totaal": 5.51
+    }
+   }
+  }
  }
 ]
