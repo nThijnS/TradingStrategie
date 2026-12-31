@@ -1,0 +1,424 @@
+{
+ "briefing": "MarktRadar 2026-12-31\nGBPUSD: GEEN_ACTIE. Geen richting met bron gevonden.\nEURUSD: GEEN_ACTIE. Te weinig zekerheid.\nZILVER: GEEN_ACTIE. Geen richting met bron gevonden.\nOLIE: GEEN_ACTIE. Geen richting met bron gevonden.\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [
+  "GBPUSD",
+  "EURUSD",
+  "ZILVER",
+  "OLIE"
+ ],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [],
+ "oordelen": [
+  {
+   "markt": "GBPUSD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "EURUSD",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Te weinig zekerheid.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "ZILVER",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  },
+  {
+   "markt": "OLIE",
+   "oordeel": "GEEN_ACTIE",
+   "reden": "Geen richting met bron gevonden.",
+   "richting": "geen",
+   "steun": [],
+   "zekerheid": null
+  }
+ ],
+ "peilmoment": "2026-12-31T18:21:24Z",
+ "ronde_id": "2026-12-31",
+ "ruw": {
+  "charts": {
+   "bevindingen": [
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.41), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 46% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1.26786, vorige dag 1.26978-1.2738, 20 dagen 1.26978-1.30623.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Downtrend (efficiëntie 0.35), uur Downtrend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "omlaag",
+     "zekerheid": 0.512
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 66% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 1.05519, vorige dag 1.05955-1.0636, 20 dagen 1.05955-1.09004.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Signaal op de laatste candle: Momentum short. Niet door de poort, dus geen bewijs.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.16), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Normale volatiliteit (hoger dan 27% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 42.575, vorige dag 40.425-41.88, 20 dagen 40.425-47.435.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Trend: dag Zijwaarts (efficiëntie 0.03), uur Zijwaarts.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Volatiliteit: Lage volatiliteit (hoger dan 9% van de dagen dit jaar).",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Niveaus: slot 80.45, vorige dag 76.18-78.78, 20 dagen 75.57-85.08.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "charts",
+   "data_tot": "2026-12-31T18:00:00Z",
+   "gemaakt_op": "2026-12-31T18:21:24Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-31"
+  },
+  "news": {
+   "bevindingen": [],
+   "bot": "news",
+   "data_tot": "2026-12-31T18:21:24Z",
+   "gemaakt_op": "2026-12-31T18:21:24Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-31"
+  },
+  "scout": {
+   "bevindingen": [
+    {
+     "bewering": "Opvallend: 24 uur -0.24% (beweging hoger dan 58% van de historie), volatiliteit 97%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h GBPUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.967
+    },
+    {
+     "bewering": "Opvallend: 24 uur -0.53% (beweging hoger dan 88% van de historie), volatiliteit 94%, volume onbekend.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h EURUSD=X",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.941
+    },
+    {
+     "bewering": "Opvallend: 24 uur +5.21% (beweging hoger dan 94% van de historie), volatiliteit 86%, volume 75%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h SI=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/SI=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.94
+    },
+    {
+     "bewering": "Opvallend: 24 uur +4.45% (beweging hoger dan 92% van de historie), volatiliteit 40%, volume 26%.",
+     "bronnen": [
+      {
+       "naam": "Yahoo Finance 1h CL=F",
+       "tijdstip": "2026-12-31T18:00:00Z",
+       "url": "https://finance.yahoo.com/quote/CL=F"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.925
+    }
+   ],
+   "bot": "scout",
+   "data_tot": "2026-12-31T18:00:00Z",
+   "gemaakt_op": "2026-12-31T18:21:24Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-31"
+  },
+  "sentiment": {
+   "bevindingen": [
+    {
+     "bewering": "Klanten 71% long. Nog geen vergelijking: 37 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-31T18:21:24Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "GBPUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 70% long. Nog geen vergelijking: 37 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-31T18:21:24Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 85% long. Nog geen vergelijking: 37 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-31T18:21:24Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "ZILVER",
+     "richting": "geen",
+     "zekerheid": 0.5
+    },
+    {
+     "bewering": "Klanten 61% long. Nog geen vergelijking: 37 van 60 metingen.",
+     "bronnen": [
+      {
+       "naam": "Capital.com klantsentiment",
+       "tijdstip": "2026-12-31T18:21:24Z",
+       "url": "https://open-api.capital.com/"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "OLIE",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "sentiment",
+   "data_tot": "2026-12-31T18:21:24Z",
+   "gemaakt_op": "2026-12-31T18:21:24Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-31"
+  },
+  "skeptic": {
+   "bevindingen": [
+    {
+     "bewering": "Tegenbewijs: Geen tegenbewijs volgens de vaste regels; de zekerheden van de bots zijn niet gemeten.",
+     "bronnen": [
+      {
+       "naam": "Gemeten kosten",
+       "tijdstip": "2026-12-31T18:21:24Z",
+       "url": "core/markets.py"
+      },
+      {
+       "naam": "Onderzoek O9",
+       "tijdstip": "2026-12-31T18:21:24Z",
+       "url": "rapport/2_onderzoek.md"
+      }
+     ],
+     "horizon": "1d",
+     "markt": "EURUSD",
+     "richting": "geen",
+     "zekerheid": 0.5
+    }
+   ],
+   "bot": "skeptic",
+   "data_tot": "2026-12-31T18:21:24Z",
+   "gemaakt_op": "2026-12-31T18:21:24Z",
+   "ontbreekt": [],
+   "ronde_id": "2026-12-31",
+   "veto": []
+  }
+ },
+ "status": "volledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": [
+  {
+   "bron": "charts",
+   "horizon": "1d",
+   "id": "2026-12-31:charts:EURUSD:0",
+   "markt": "EURUSD",
+   "richting": "omlaag",
+   "vastgelegd_op": "2026-12-31T18:21:24Z",
+   "zekerheid": 0.512
+  }
+ ]
+}
