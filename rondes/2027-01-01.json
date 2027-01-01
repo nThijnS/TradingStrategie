@@ -1,0 +1,48 @@
+{
+ "briefing": "MarktRadar 2027-01-01\nGeen markten bekeken.\nOntbreekt: scout: EURUSD: koers te oud voor een open markt; scout: GBPUSD: koers te oud voor een open markt; scout: NQ: koers te oud voor een open markt; scout: ES: koers te oud voor een open markt; scout: GOUD: koers te oud voor een open markt; scout: ZILVER: koers te oud voor een open markt; scout: OLIE: koers te oud voor een open markt; scout: AAPL: koers te oud voor een open markt; scout: NVDA: koers te oud voor een open markt; scout: MSFT: koers te oud voor een open markt\nGeen financieel advies.",
+ "droog": false,
+ "kosten_usd": 0.0,
+ "markten": [],
+ "modellen": {},
+ "niet_meegeteld": [],
+ "ontbreekt": [
+  "scout: EURUSD: koers te oud voor een open markt",
+  "scout: GBPUSD: koers te oud voor een open markt",
+  "scout: NQ: koers te oud voor een open markt",
+  "scout: ES: koers te oud voor een open markt",
+  "scout: GOUD: koers te oud voor een open markt",
+  "scout: ZILVER: koers te oud voor een open markt",
+  "scout: OLIE: koers te oud voor een open markt",
+  "scout: AAPL: koers te oud voor een open markt",
+  "scout: NVDA: koers te oud voor een open markt",
+  "scout: MSFT: koers te oud voor een open markt"
+ ],
+ "oordelen": [],
+ "peilmoment": "2027-01-01T18:41:00Z",
+ "ronde_id": "2027-01-01",
+ "ruw": {
+  "scout": {
+   "bevindingen": [],
+   "bot": "scout",
+   "data_tot": "2027-01-01T18:00:00Z",
+   "gemaakt_op": "2027-01-01T18:41:00Z",
+   "ontbreekt": [
+    "EURUSD: koers te oud voor een open markt",
+    "GBPUSD: koers te oud voor een open markt",
+    "NQ: koers te oud voor een open markt",
+    "ES: koers te oud voor een open markt",
+    "GOUD: koers te oud voor een open markt",
+    "ZILVER: koers te oud voor een open markt",
+    "OLIE: koers te oud voor een open markt",
+    "AAPL: koers te oud voor een open markt",
+    "NVDA: koers te oud voor een open markt",
+    "MSFT: koers te oud voor een open markt"
+   ],
+   "ronde_id": "2027-01-01"
+  }
+ },
+ "status": "onvolledig",
+ "toelichting": {},
+ "versie": 1,
+ "voorspellingen": []
+}
