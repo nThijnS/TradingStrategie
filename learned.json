@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T20:52-05:00",
+ "bijgewerkt": "2026-12-31T21:01-05:00",
  "markten": {
   "EURUSD": {
    "actief": false,
@@ -72,11 +72,11 @@
    "need_bias_b": false,
    "variant": "strenger · TP 2.0 · alle sessies · bias geen",
    "score": {
-    "n": 28,
-    "gem": 0.197,
-    "score": -0.034,
-    "win": 0.464,
-    "totaal": 5.51
+    "n": 29,
+    "gem": 0.154,
+    "score": -0.073,
+    "win": 0.448,
+    "totaal": 4.47
    },
    "sinds": "2026-12-05",
    "selectie": {
